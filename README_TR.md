@@ -2,6 +2,8 @@
 
 **n8n** üzerinde çalışan, tamamen otomatik bir işe alım hattı. Adayı çevrimiçi başvurusundan mülakat randevusunun planlanmasına kadar götürür ve bu süreçte CV'yi yapay zeka ile otomatik olarak değerlendirir. Görünen arayüz (form, e-postalar, sorular) **Türkçe**'dir.
 
+![n8n İş Akışı](ise.png)
+
 ---
 
 ## 1. Bu proje ne işe yarar
